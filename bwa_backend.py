@@ -118,7 +118,7 @@ class State(TypedDict):
 llm = ChatOpenAI(model=os.getenv("MODEL"), 
         base_url=os.getenv("BASE_URL"),
         api_key=os.getenv("API_KEY"),
-                 temperature=0.2, max_tokens=4096)
+                 temperature=0.2)
 
 # -----------------------------
 # 3) Router
