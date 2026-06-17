@@ -1,0 +1,9 @@
+streamlit
+pandas
+pydantic
+langgraph
+langchain-openai
+langchain-core
+python-dotenv
+langchain-community
+google-genai
